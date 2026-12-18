@@ -1,19 +1,19 @@
 {
- "genere": "2026-11-27T08:10:45Z",
- "mois_afnic": "202610",
- "source": "202610_OPENDATA_A-NomsDeDomaineEnPointFr.csv",
+ "genere": "2026-12-18T10:41:18Z",
+ "mois_afnic": "202611",
+ "source": "202611_OPENDATA_A-NomsDeDomaineEnPointFr.csv",
  "comptes": {
-  "lignes": 10360977,
-  "actifs": 4738775,
-  "gardes": 4696991,
-  "sous_domaine": 7063,
-  "retires": 5622202,
-  "non_ascii": 34721
+  "lignes": 10457322,
+  "actifs": 4797523,
+  "gardes": 4755495,
+  "sous_domaine": 7047,
+  "retires": 5659799,
+  "non_ascii": 34981
  },
- "zip_octets": 127416713,
- "fichiers_octets": 32878937,
+ "zip_octets": 128514653,
+ "fichiers_octets": 33288465,
  "durees_s": {
-  "telechargement": 8,
+  "telechargement": 10,
   "empreintes": 15
  }
 }
